@@ -1,0 +1,148 @@
+body{
+   margin:100px 150px 100px 150px;
+   align-items: center;
+   justify-content: center;
+   display: flex;
+   flex-direction: column;
+   font-family: 'Courier New', Courier, monospace;
+   font-weight: bolder;
+}
+.container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 450px;
+    height:320px ;
+    padding-left:20px ;
+    padding-right: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    border: solid rgb(12, 12, 80);
+    background-color:  rgb(12, 12, 80);
+    border-radius:15px ;
+    border-bottom: 5px solid red;
+}
+.home{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top:20px ;
+    margin-bottom:20px ;
+    
+}
+.img-b{
+    display: flex;
+    
+    align-items: center;
+    border: solid rgb(12, 12, 80);
+    background-color:  rgb(12, 12, 80);
+    border-radius:15px ;
+    margin-left: 2px;
+    margin-right: 2px;
+    margin-bottom:200px ;
+  
+}
+
+.guest{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top:20px ;
+    margin-bottom:20px ;
+    
+}
+button{
+    margin-top:15px;
+    
+    width:25px ;
+    height:25px ;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    font-family: 'Seven Segment', sans-serif;
+    font-weight: bolder;
+}
+h1{
+    margin-left: auto;
+    margin-right: auto;
+    color: azure;
+}
+#score-el{
+    margin-left: 5px;
+    margin-right: 5px;
+    padding-top: auto;
+    padding-bottom: auto;
+    text-align:center ;
+    border:solid black;
+    border-radius:3px ;
+    
+    background-color: black;
+    width:130px ;
+    height: 80px;
+    color: red;
+    font-family: 'Seven Segment', sans-serif;
+    font-size:90px ;
+    font-weight: bolder;
+}
+
+#score-e{
+    margin-left: 5px;
+    margin-right: 5px;
+    padding-top: auto;
+    padding-bottom: auto;
+    text-align:center ;
+    border:solid black;
+    border-radius:3px ;
+    background-color: black;
+    width:130px ;
+    height: 80px;
+    color: red;
+    font-family: 'Seven Segment', sans-serif;
+    font-size: 90px;
+    font-weight: bolder;
+}
+
+.guest-btn{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: stretch;
+}
+
+.home-btn{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: stretch;
+}
+#num-el1{
+    margin-left:5px ;
+    margin-right: 5px;
+}
+
+#num-el2{
+    margin-left:5px ;
+    margin-right: 5px;
+}
+
+#num-el3{
+    margin-left:5px ;
+    margin-right: 5px;
+}
+
+#num4{
+    margin-left:5px ;
+    margin-right: 5px;
+}
+
+#num5{
+    margin-left:5px ;
+    margin-right: 5px;
+}
+
+#num6{
+    margin-left:5px ;
+    margin-right: 5px;
+}
